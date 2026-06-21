@@ -33,7 +33,8 @@ SKIP_DIRS = {
 }
 
 SKIP_FILES = {
-    "scan_m3_secrets.py",  # Scanner self-reference patterns
+    "scan_m3_secrets.py",
+    "SRU_OROCHI_M3_EVIDENCE_RETURN_PACK.md",  # Scanner documentation examples
 }
 
 SKIP_EXTENSIONS = {
