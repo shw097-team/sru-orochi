@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: sru-orochi
+Version: 0.0.0+m3
+Summary: SRU_OROCHI M3 minimal repo skeleton and fail-closed contract checks
+License: Apache-2.0
+Project-URL: Repository, https://github.com/shw097-team/sru-orochi
+Project-URL: Documentation, https://github.com/shw097-team/sru-orochi/tree/main/docs
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0; extra == "dev"
+Dynamic: license-file
+
+# SRU_OROCHI
+
+Formal implementation repository for SRU_OROCHI project.
+
+See: docs/architecture/M3_REPO_BOOTSTRAP_DECISION.md

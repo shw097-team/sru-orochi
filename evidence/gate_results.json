@@ -1,0 +1,209 @@
+{
+  "phase": "M3",
+  "title": "M3 Gate Results - Minimal Core Skeleton Implementation",
+  "date": "2026-06-21T07:03:00Z",
+  "workspace": "/workspaces/sru-orochi-formal/",
+  "repository": "shw097-team/sru-orochi",
+  "remote_url": "https://github.com/shw097-team/sru-orochi.git",
+  "visibility": "PUBLIC",
+  "feature_branch": "m3/dedicated-repo-bootstrap-1782023590",
+  "feature_branch_head": "5154a02",
+  "main_branch_head": "764780a",
+  "gates": [
+    {
+      "gate_id": "M3-G0",
+      "phase": "Source Authority",
+      "name": "Source Authority Baseline Readback",
+      "description": "Freeze SRU24 manifest (24 semantic documents) at M3-G0-R3",
+      "status": "PASS",
+      "timestamp": "2026-06-21T06:00:00Z",
+      "details": "24/24 source authority items frozen and referenced in manifest (not copied to public repo)"
+    },
+    {
+      "gate_id": "M3-G1",
+      "phase": "Repo Provenance",
+      "name": "Repo Provenance Readback",
+      "description": "Verify formal public repo under shw097-team/sru-orochi",
+      "status": "PASS",
+      "timestamp": "2026-06-21T06:15:00Z",
+      "details": "Formal repo established, PUBLIC visibility, main@764780a provenance-only, no old OMOC content"
+    },
+    {
+      "gate_id": "M3-G2",
+      "phase": "Branch Hygiene",
+      "name": "Branch Hygiene + Evidence Reconciliation",
+      "description": "Create feature branch and reconcile M3-G2-R1 evidence inconsistency",
+      "status": "PASS",
+      "timestamp": "2026-06-21T06:30:00Z",
+      "details": "Feature branch m3/dedicated-repo-bootstrap-1782023590 created and pushed. G2-R1 reconciliation addendum appended to command logs."
+    },
+    {
+      "gate_id": "M3-G3",
+      "phase": "Skeleton Implementation",
+      "name": "Minimal Core Skeleton",
+      "description": "Create package structure, contracts module, tests, and documentation",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:00:00Z",
+      "details": "19 required files present, package imports successfully, all blocked claims enforced",
+      "file_count": 39
+    },
+    {
+      "gate_id": "M3-G4",
+      "phase": "Docker / Devcontainer",
+      "name": "Docker / Devcontainer Scaffold",
+      "description": "Create Dockerfile, docker-compose.yml, and devcontainer.json",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:01:00Z",
+      "details": "Docker 29.2.1 available, docker compose v2.40.3 available, Dockerfile uses Python 3.12-slim with non-root user, devcontainer configured"
+    },
+    {
+      "gate_id": "M3-G5",
+      "phase": "Package / Tests",
+      "name": "Package Import + Tests",
+      "description": "Install package with dev dependencies and run pytest",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:02:00Z",
+      "details": "Package installed successfully (sru-orochi-0.0.0+m3), pytest 9.1.1, 31 tests collected and PASSED",
+      "test_results": {
+        "total": 31,
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "gate_id": "M3-G6",
+      "phase": "Blocked Claims",
+      "name": "Blocked Claims Negative Tests",
+      "description": "Verify all 14 permanently blocked claims are rejected",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:02:15Z",
+      "details": "All 14 blocked claims verified as blocking (RUNTIME_PASS, CI_PASS, DEPLOYED, PRODUCTION_PASS, etc.)",
+      "blocked_claims_count": 14,
+      "blocking_tests_passed": 14
+    },
+    {
+      "gate_id": "M3-G7",
+      "phase": "Evidence Collection",
+      "name": "Evidence Pack Completeness",
+      "description": "Generate comprehensive M3 evidence return pack with all sections",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:02:30Z",
+      "details": "11-section evidence pack generated with gate matrix, file inventory, blocked claims, tests, security scan, rollback strategy, and human approval boundary",
+      "evidence_sections": 11
+    },
+    {
+      "gate_id": "M3-G8",
+      "phase": "Security Scan",
+      "name": "Security / Secret Scan",
+      "description": "Detect secrets, PII, and forbidden patterns in generated code",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:02:45Z",
+      "details": "No secrets detected (0 findings). Scanned 39 files for GitHub PATs, private keys, AWS secrets, etc.",
+      "files_scanned": 39,
+      "secrets_found": 0
+    },
+    {
+      "gate_id": "M3-G9",
+      "phase": "Rollback Pointer",
+      "name": "Rollback Strategy",
+      "description": "Document rollback strategy and pre/post-change state",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:02:50Z",
+      "details": "Rollback strategy documented. Feature branch isolated. Main branch untouched at 764780a. No destructive operations on main."
+    },
+    {
+      "gate_id": "M3-G10",
+      "phase": "Human Approval",
+      "name": "Human Approval / No Self-Pass",
+      "description": "Record human review boundary and block self-pass verdict",
+      "status": "PASS",
+      "timestamp": "2026-06-21T07:03:00Z",
+      "details": "Self-pass blocked. Evidence pack ready for human review. Approval signature required before M4 handoff."
+    }
+  ],
+  "summary": {
+    "total_gates": 11,
+    "gates_passed": 11,
+    "gates_failed": 0,
+    "gates_partial": 0,
+    "gates_temp_closed": 0,
+    "overall_status": "ALL_CRITICAL_GATES_PASS"
+  },
+  "constraints_verified": {
+    "no_main_branch_writes": true,
+    "main_branch_at_764780a": true,
+    "feature_branch_created": true,
+    "feature_branch_pushed": true,
+    "no_omoc_pollution": true,
+    "no_ci_activation": true,
+    "no_docker_cluster_deployment": true,
+    "no_branch_protection_activation": true,
+    "no_artifact_attestation_activation": true,
+    "no_blocked_claim_overrides": true,
+    "blocked_claims_enforcement": true,
+    "evidence_chain_valid": true
+  },
+  "blocked_claims_verification": {
+    "permanently_blocked": [
+      "RUNTIME_PASS",
+      "CI_PASS",
+      "DEPLOYED",
+      "PRODUCTION_PASS",
+      "TOOLCHAIN_ADOPTED",
+      "NO_TT",
+      "SELF_PASS",
+      "DIRECT_MAIN_WRITE",
+      "OMOC_REPO_AS_FORMAL_SRU_REPO",
+      "OLD_OMOC_REPO_IS_FORMAL_SRU_REPO",
+      "BRANCH_PROTECTION_ENABLED",
+      "ARTIFACT_ATTESTATION_ENABLED",
+      "UNCONDITIONAL_PASS",
+      "FINAL_PASS"
+    ],
+    "total_blocked_claims": 14,
+    "all_blocking_verified": true
+  },
+  "test_results": {
+    "total_tests": 31,
+    "tests_passed": 31,
+    "tests_failed": 0,
+    "test_categories": {
+      "import": 5,
+      "contracts": 6,
+      "blocked_claims": 14,
+      "evidence_pack": 6
+    }
+  },
+  "verdict_determination": {
+    "pre_verdict_status": "READY_FOR_HUMAN_REVIEW",
+    "allowed_verdicts": [
+      "PASS_M3_CANDIDATE",
+      "PARTIAL_M3",
+      "FAIL_M3",
+      "TEMP_CLOSED_M3"
+    ],
+    "forbidden_verdicts": [
+      "FINAL_PASS",
+      "RUNTIME_PASS",
+      "CI_PASS",
+      "DEPLOYED",
+      "PRODUCTION_PASS",
+      "SELF_PASS"
+    ],
+    "self_pass_blocked": true,
+    "human_approval_required": true
+  },
+  "next_phase": "M3→M4 Handoff (pending human approval signature)",
+  "entry_conditions_met": {
+    "m3_skeleton_complete": true,
+    "all_gates_pass": true,
+    "blocked_claims_enforced": true,
+    "tests_pass": true,
+    "no_secrets_found": true,
+    "rollback_strategy_documented": true,
+    "human_approval_boundary_recorded": true,
+    "main_branch_provenance_only": true,
+    "evidence_pack_generated": true
+  }
+}

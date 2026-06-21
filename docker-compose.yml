@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  sru-orochi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sru-orochi-m3
+    image: sru-orochi:m3
+    working_dir: /app
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: /bin/bash

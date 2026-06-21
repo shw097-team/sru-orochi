@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sru-orochi"
+version = "0.0.0+m3"
+description = "SRU_OROCHI M3 minimal repo skeleton and fail-closed contract checks"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=4.0"]
+
+[project.urls]
+Repository = "https://github.com/shw097-team/sru-orochi"
+Documentation = "https://github.com/shw097-team/sru-orochi/tree/main/docs"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --tb=short"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["sru_orochi*"]

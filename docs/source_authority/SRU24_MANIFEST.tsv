@@ -1,0 +1,25 @@
+id	name	description	source_mode	reference_location	status
+SRU-IPC	Inter-Process Communication	IPC protocols and contract enforcement	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-PRD	Product Requirements Document	Core functional and non-functional requirements	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-SDD	System Design Document	Architecture, data models, and system flow	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-ADR	Architecture Decision Records	Design rationale and tradeoff analysis	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-MVP	Minimal Viable Product Specification	Core feature set for M3	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-REPO	Repository and Branching Strategy	Formal repo structure and branch hygiene	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-CODING	Coding Standards and Conventions	Language, style, and linting rules	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-AGENT	Agent and Tool Integration	Subagent delegation and tool usage patterns	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-TOOLS	Tool Orchestration and Extension	Available tools and custom tool integration	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-SEC	Security and Privacy Requirements	Authorization, secrets handling, PII protection	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-EVAL	Evaluation and Testing Strategy	Test plan, coverage requirements, validation gates	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-EVIDENCE	Evidence Collection and Attestation	Evidence pack structure, gate results, human approval	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-TRACE	Traceability and Technical Tracking	Requirement tracing and TT ledger format	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-MEMORY	Agent Memory and State Management	Context preservation and session continuity	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-HANDOFF	Handoff and Continuity Contracts	Phase boundaries and milestone contracts	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-MIGRATION	Migration and Compatibility	STEP0/STEP1/M2 compatibility and upgrade path	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-OPS	Operations and Deployment	CI/CD, monitoring, and operational runbooks	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-RELEASE	Release and Versioning	Semantic versioning, release candidate criteria, changelog	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-TASKSPEC	Task Specification and Construction Contract	Gate definitions, verification criteria, allowed actions	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-RSI	Resilience and Incident Response	Failure modes, recovery strategies, chaos engineering	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-UX-HAI	User Experience and HAI Interaction	Prompt engineering, feedback loops, UX guidelines	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-ECOSYSTEM	Ecosystem and Integration	Plugin architecture, third-party integration, extensibility	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-FULL	Full System Integration	End-to-end flows, integration testing, system verification	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED
+SRU-TEST	Testing Infrastructure and Test Framework	Test runner, test utilities, continuous testing	FROZEN_BY_M3_G0_R3_NOT_COPIED_TO_PUBLIC_REPO	M3-G0-R3 Evidence Pack	ACCEPTED

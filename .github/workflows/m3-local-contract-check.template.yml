@@ -1,0 +1,18 @@
+# TEMPLATE ONLY - DO NOT ACTIVATE UNTIL WI-GHA-PIN-001 COMPLETE
+# SHA pinning is required before enabling this workflow
+
+name: M3 Local Contract Check
+on: pull_request
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest tests/ -v
+      - run: python scripts/verify_m3_skeleton.py --root . --strict-source-authority
+      - run: python scripts/scan_m3_secrets.py --root .
